@@ -1,0 +1,17 @@
+{
+  "name": "vaultcrypt-mcp",
+  "version": "0.2.0",
+  "description": "MCP server giving AI agents local file encryption — AES-256-GCM encrypt/decrypt & passphrase generation (free), plus whole-folder encrypt/decrypt (Pro). Keys & files never leave the machine.",
+  "type": "module",
+  "main": "server.mjs",
+  "bin": { "vaultcrypt-mcp": "server.mjs" },
+  "files": ["server.mjs", "lib.mjs", "license.mjs", "README.md"],
+  "scripts": { "test": "node smoke.mjs" },
+  "keywords": ["mcp", "model-context-protocol", "mcp-server", "encryption", "aes", "privacy", "claude", "ai-agent", "ai-tools"],
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.4.3"
+  }
+}
